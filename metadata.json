@@ -1,0 +1,8 @@
+{
+  "name": "Mikk",
+  "description": "A quiet-futuristic, editorially restrained website for Mikk - the communication tool that fills the gap between texting and video calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

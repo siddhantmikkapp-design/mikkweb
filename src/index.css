@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", serif;
+
+  --color-brand-ink: #14100e;
+  --color-brand-panel: #1c1613;
+  --color-brand-text: #f3ede6;
+  --color-brand-muted: rgba(243, 237, 230, 0.62);
+  --color-brand-coral: #ff8a5c;
+  --color-brand-amber: #e8c07d;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #14100e;
+  scroll-behavior: auto;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #f3ede6;
+  overflow-x: hidden;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+@keyframes waveformIdle {
+  0%, 100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes softDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes radialPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.2;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.35;
+  }
+}
+
+.animate-breathe {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+.animate-waveform-idle {
+  animation: waveformIdle 1.8s ease-in-out infinite;
+}
+
+.animate-soft-drift {
+  animation: softDrift 4.2s ease-in-out infinite;
+}
+
+.animate-radial-pulse {
+  animation: radialPulse 6s ease-in-out infinite;
+}
+
+/* Texture Grain Overlay */
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://res.cloudinary.com/dtb5axxol/image/upload/v1783011874/ChatGPT_Image_Jul_2_2026_10_14_30_PM_mdz8wv.png');
+  background-repeat: repeat;
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.avatar-mask {
+  mask-image: radial-gradient(circle, black 40%, transparent 80%);
+  -webkit-mask-image: radial-gradient(circle, black 40%, transparent 80%);
+}
+
+.glow-pulse {
+  background: radial-gradient(circle, rgba(255, 138, 92, 0.06) 0%, transparent 70%);
+}
