@@ -3,8 +3,51 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MiKK - Chat using Avatar</title>
-     <link rel="icon" type="image/png" href="https://res.cloudinary.com/injhax8m/image/upload/v1783326243/mikk_favicon_32_nzb14j.png" />
+
+    <!-- Baseline title & description (Home page copy; overridden per-route by static plugin + react-helmet-async) -->
+    <title>Mikk — Two Avatars, One Real Conversation</title>
+    <meta name="description" content="Type your message, theirs types back — speak to each other through expressive 3D avatars, without ever turning on a camera. Join the waitlist." />
+    <link rel="canonical" href="https://mikk.live/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/injhax8m/image/upload/v1783326243/mikk_favicon_32_nzb14j.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mikk" />
+    <meta property="og:title" content="Mikk — Two Avatars, One Real Conversation" />
+    <meta property="og:description" content="Type your message, theirs types back — speak to each other through expressive 3D avatars, without ever turning on a camera. Join the waitlist." />
+    <meta property="og:url" content="https://mikk.live/" />
+    <meta property="og:image" content="https://res.cloudinary.com/injhax8m/image/upload/f_auto,q_auto/v1783331560/mikk_og_1200x630_mqavph.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mikk — two expressive 3D avatars having a real conversation" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mikk — Two Avatars, One Real Conversation" />
+    <meta name="twitter:description" content="Type your message, theirs types back — speak to each other through expressive 3D avatars, without ever turning on a camera. Join the waitlist." />
+    <meta name="twitter:image" content="https://res.cloudinary.com/injhax8m/image/upload/f_auto,q_auto/v1783331560/mikk_og_1200x630_mqavph.png" />
+
+    <!-- Performance: Cloudinary CDN hints -->
+    <link rel="preconnect" href="https://res.cloudinary.com" crossorigin="anonymous" />
+    <link rel="dns-prefetch" href="https://res.cloudinary.com" />
+
+    <!-- Organization JSON-LD schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Mikk",
+      "url": "https://mikk.live",
+      "logo": "https://res.cloudinary.com/injhax8m/image/upload/v1783326243/mikk_favicon_32_nzb14j.png",
+      "contactPoint": { "@type": "ContactPoint", "email": "admin@mikk.live" },
+      "sameAs": [
+        "https://www.linkedin.com/company/mikk-inter",
+        "https://instagram.com/mikk.inter"
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>

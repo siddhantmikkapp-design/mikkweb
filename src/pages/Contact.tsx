@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { BRAND } from "../types";
 import { useInView } from "../hooks/useInView";
+import PageMeta from "../components/PageMeta";
 import { ArrowUpRight, Send, Check } from "lucide-react";
 
 export default function Contact() {
@@ -53,6 +54,11 @@ export default function Contact() {
         inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
       }`}
     >
+      <PageMeta
+        title="Contact Mikk — Say Something"
+        description="Reach out for press, partnership, or a quiet note on communication."
+        canonical="https://mikk.live/contact"
+      />
       <div className="max-w-[560px] w-full flex flex-col">
         
         {/* Header */}

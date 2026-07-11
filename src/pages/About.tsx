@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { BRAND, ASSETS } from "../types";
 import { useInView } from "../hooks/useInView";
+import PageMeta from "../components/PageMeta";
 import { ArrowRight, BookOpen } from "lucide-react";
 
 export default function About() {
@@ -13,6 +14,11 @@ export default function About() {
 
   return (
     <div className="pt-32 pb-24 px-6 md:px-14 flex flex-col items-center">
+      <PageMeta
+        title="About Mikk — A Different Register of Speech"
+        description="The story behind Mikk, why we built a conversation platform for people who'd rather express than expose themselves."
+        canonical="https://mikk.live/about"
+      />
       
       {/* Editorial Header */}
       <div className="max-w-[640px] w-full text-left mb-16 md:mb-24">
@@ -99,6 +105,8 @@ export default function About() {
               loop
               muted
               playsInline
+              preload="none"
+              poster={ASSETS.OG_IMAGE}
               className="w-full aspect-video md:h-[400px] object-cover opacity-85 hover:opacity-100 transition-opacity duration-500"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#14100e]/80 via-transparent to-transparent pointer-events-none" />

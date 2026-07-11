@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ASSETS, BRAND } from "../types";
 import { useInView } from "../hooks/useInView";
 import TTSDemo from "../components/TTSDemo";
+import PageMeta from "../components/PageMeta";
 import { ArrowRight, Sparkles } from "lucide-react";
 
 export default function Home() {
@@ -37,6 +38,11 @@ export default function Home() {
 
   return (
     <div className="flex flex-col w-full overflow-hidden">
+      <PageMeta
+        title="Mikk — Two Avatars, One Real Conversation"
+        description="Type your message, theirs types back — speak to each other through expressive 3D avatars, without ever turning on a camera. Join the waitlist."
+        canonical="https://mikk.live/"
+      />
       
       {/* SECTION A — HERO */}
       <section
