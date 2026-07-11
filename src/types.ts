@@ -21,7 +21,7 @@ export const ASSETS = {
   AVATAR_LOOP_VIDEO_B: "https://res.cloudinary.com/injhax8m/video/upload/f_auto,q_auto/v1783616016/Male_avatar_speaking_with_expres__202607092218_defdu4.mp4",
   TEXTURE_GRAIN: "https://res.cloudinary.com/dtb5axxol/image/upload/f_auto,q_auto/v1783011874/ChatGPT_Image_Jul_2_2026_10_14_30_PM_mdz8wv.png",
   ABOUT_VIDEO: "https://res.cloudinary.com/injhax8m/video/upload/f_auto,q_auto/v1783681132/Two_avatars_chatting_screen_mockup_202607101628_wvzqoj.mp4",
-  OG_IMAGE: "https://res.cloudinary.com/dtb5axxol/image/upload/f_auto,q_auto/v1783011872/ChatGPT_Image_Jul_2_2026_10_29_41_PM_c9vzap.png",
+  OG_IMAGE: "https://res.cloudinary.com/injhax8m/image/upload/f_auto,q_auto/v1783331560/mikk_og_1200x630_mqavph.png",
   HOW_IT_WORKS_AVATAR_1: "https://res.cloudinary.com/injhax8m/image/upload/f_auto,q_auto/v1783679218/ChatGPT_Image_Jul_10_2026_03_56_20_PM_ctygfz.png",
   HOW_IT_WORKS_AVATAR_2: "https://res.cloudinary.com/injhax8m/image/upload/f_auto,q_auto/v1783679208/ChatGPT_Image_Jul_10_2026_03_53_04_PM_gxbjks.png",
 };
