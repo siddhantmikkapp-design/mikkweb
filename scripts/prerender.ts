@@ -75,6 +75,7 @@ function buildHtml(appHtml: string, helmet: any, cssFile: string): string {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="7mqV0LzYb0Eq9dusA0bF2TMQ0MHMBsacXCRvxg4Uhwo" />
 
     ${title}
     ${metaTags}
