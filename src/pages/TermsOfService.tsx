@@ -195,7 +195,7 @@ export default function TermsOfService() {
                 <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
                 <span>Developer: Siddhant Singh</span>
                 <span>Email: <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a></span>
-                <span> Read: <a ref="/PrivacyPolicy" clahssName="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/privacy-policy</a></span>
+                <span> Read: <a ref="PrivacyPolicy" clahssName="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/privacy-policy</a></span>
               </div>
             </div>
 
