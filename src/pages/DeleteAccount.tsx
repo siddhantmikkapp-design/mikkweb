@@ -180,7 +180,7 @@ export default function DeleteAccount() {
                   type="text"
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
-                  placeholder="Your Mikk username or account ID (optional)"
+                  placeholder="Your Mikk username or account ID or Day of creation"
                   className="bg-brand-ink/50 text-brand-text placeholder-brand-muted/30 text-sm px-4 py-3 rounded-xl border border-brand-text/10 focus:border-brand-coral/50 focus:outline-none transition-all duration-300"
                 />
               </div>
