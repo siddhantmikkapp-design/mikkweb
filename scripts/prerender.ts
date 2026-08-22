@@ -30,9 +30,12 @@ const FAVICON =
   "https://res.cloudinary.com/injhax8m/image/upload/v1783326243/mikk_favicon_32_nzb14j.png";
 
 const ROUTES = [
-  { url: "/",        outDir: DIST,                          outFile: path.join(DIST, "index.html") },
-  { url: "/about",   outDir: path.join(DIST, "about"),    outFile: path.join(DIST, "about", "index.html") },
-  { url: "/contact", outDir: path.join(DIST, "contact"),  outFile: path.join(DIST, "contact", "index.html") },
+  { url: "/",                 outDir: DIST,                                  outFile: path.join(DIST, "index.html") },
+  { url: "/about",            outDir: path.join(DIST, "about"),            outFile: path.join(DIST, "about", "index.html") },
+  { url: "/contact",          outDir: path.join(DIST, "contact"),          outFile: path.join(DIST, "contact", "index.html") },
+  { url: "/delete-account",   outDir: path.join(DIST, "delete-account"),   outFile: path.join(DIST, "delete-account", "index.html") },
+  { url: "/privacy-policy",   outDir: path.join(DIST, "privacy-policy"),   outFile: path.join(DIST, "privacy-policy", "index.html") },
+  { url: "/terms-of-service", outDir: path.join(DIST, "terms-of-service"), outFile: path.join(DIST, "terms-of-service", "index.html") },
 ];
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
@@ -75,7 +78,8 @@ function buildHtml(appHtml: string, helmet: any, cssFile: string): string {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="google-site-verification" content="Xl72JWyUHCsgctNWh9BPNAlQj4MuD6w2qg7uB3ypVog" />
+    <meta name="google-site-verification" content="7mqV0LzYb0Eq9dusA0bF2TMQ0MHMBsacXCRvxg4Uhwo" />
+
     ${title}
     ${metaTags}
     ${linkTags}
