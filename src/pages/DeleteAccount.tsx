@@ -3,7 +3,7 @@ import { useInView } from "../hooks/useInView";
 import PageMeta from "../components/PageMeta";
 import { Trash2, Send, Check, AlertTriangle } from "lucide-react";
 
-const WEB3FORMS_ACCESS_KEY = "YOUR_ACCESS_KEY_HERE"; // Replace with your Web3Forms access key
+const WEB3FORMS_ACCESS_KEY = "4dff8070-2fdc-430c-9829-b03e3d08c775"; // Replace with your Web3Forms access key
 
 export default function DeleteAccount() {
   const [sectionRef, inView] = useInView<HTMLDivElement>();
