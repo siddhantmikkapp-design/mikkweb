@@ -144,7 +144,7 @@ export default function TermsOfService() {
             <div className="flex flex-col gap-4">
               <h2 className="font-serif text-xl text-brand-text tracking-tight">8. Account Deletion and Termination</h2>
               <p>
-                You may delete your account at any time via Account → Settings → Privacy & Safety → Delete Account within the App, by visiting <a ref="/delete-account" clahssName="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/delete-account</a>, or by emailing <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a>. We may suspend or terminate your account if you violate these Terms, or as required by law.
+                You may delete your account at any time via Account → Settings → Privacy & Safety → Delete Account within the App, by visiting <a href="https://mikk.live/delete-account" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/delete-account</a>, or by emailing <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a>. We may suspend or terminate your account if you violate these Terms, or as required by law.
               </p>
             </div>
 
@@ -188,17 +188,16 @@ export default function TermsOfService() {
               </p>
             </div>
 
-           {/* Section 14 */}
-<div className="flex flex-col gap-4 border-t border-brand-text/5 pt-8">
-  <h2 className="font-serif text-xl text-brand-text tracking-tight">14. Contact Us</h2>
-  <div className="flex flex-col gap-1">
-    <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
-    <span>Developer: Siddhant Singh</span>
-    <span>Email: <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a></span>
-    <span>Read: <a href="https://mikk.live/privacy-policy" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">Privacy Policy</a></span>
-  </div>
-</div>
-            
+            {/* Section 14 */}
+            <div className="flex flex-col gap-4 border-t border-brand-text/5 pt-8">
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">14. Contact Us</h2>
+              <div className="flex flex-col gap-1">
+                <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
+                <span>Developer: Siddhant Singh</span>
+                <span>Email: <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a></span>
+                <span>Read: <a href="https://mikk.live/privacy-policy" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">Privacy Policy</a></span>
+              </div>
+            </div>
 
           </div>
         </div>
