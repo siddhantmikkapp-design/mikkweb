@@ -188,16 +188,17 @@ export default function TermsOfService() {
               </p>
             </div>
 
-            {/* Section 14 */}
-            <div className="flex flex-col gap-4 border-t border-brand-text/5 pt-8">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">14. Contact Us</h2>
-              <div className="flex flex-col gap-1">
-                <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
-                <span>Developer: Siddhant Singh</span>
-                <span>Email: <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a></span>
-                <span> Read: <a ref="PrivacyPolicy" clahssName="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/privacy-policy</a></span>
-              </div>
-            </div>
+           {/* Section 14 */}
+<div className="flex flex-col gap-4 border-t border-brand-text/5 pt-8">
+  <h2 className="font-serif text-xl text-brand-text tracking-tight">14. Contact Us</h2>
+  <div className="flex flex-col gap-1">
+    <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
+    <span>Developer: Siddhant Singh</span>
+    <span>Email: <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a></span>
+    <span>Read: <a href="https://mikk.live/privacy-policy" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">Privacy Policy</a></span>
+  </div>
+</div>
+            
 
           </div>
         </div>
