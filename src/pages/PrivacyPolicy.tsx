@@ -74,11 +74,15 @@ export default function PrivacyPolicy() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                    <span><strong className="text-brand-text">Profile picture</strong> — if you choose to set a profile picture, you select an existing photo from your device's gallery through your device's native photo picker. Uploading a profile picture is optional, and Mikk does not access your camera to take one — you can only choose a photo that already exists on your device.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
                     <span><strong className="text-brand-text">Your Mikk ID</strong>: every account has a unique Mikk ID. This ID is not publicly listed or searchable within the App at large — it is visible only to the specific people you choose to share it with (for example, by sending it to someone through another app or platform). Anyone who has your Mikk ID can search for you within Mikk and start a conversation. We recommend only sharing your ID with people you trust.</span>
                   </li>
                 </ul>
                 <p>
-                  <strong className="text-brand-text">Information we do not collect:</strong> we do not collect device advertising identifiers, IP-based tracking/analytics data, microphone or camera data, or biometric data. Mikk does not currently show third-party ads.
+                  <strong className="text-brand-text">Information we do not collect:</strong> we do not collect device advertising identifiers, IP-based tracking/analytics data, microphone or camera data, or biometric data. We do not access your camera at any point — the profile picture feature only lets you select an existing image from your gallery. Mikk does not currently show third-party ads.
                 </p>
               </div>
             </div>
@@ -101,6 +105,10 @@ export default function PrivacyPolicy() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                  <span><strong className="text-brand-text">Profile picture</strong> — displayed to other users you communicate with as part of your profile.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
                   <span><strong className="text-brand-text">Text-to-speech processing</strong> — the text of your messages is sent to a third-party AI provider (currently xAI's Grok) solely to generate the synthesized voice audio your avatar speaks with.</span>
                 </li>
               </ul>
@@ -111,7 +119,7 @@ export default function PrivacyPolicy() {
             <div className="flex flex-col gap-4">
               <h2 className="font-serif text-xl text-brand-text tracking-tight">3. Where Your Data Is Stored</h2>
               <p>
-                Your account information and chat messages are stored using Google Firebase (including Firestore/Realtime Database and related Firebase infrastructure). Data is transmitted using industry-standard encryption (HTTPS/TLS).
+                Your account information, chat messages, and profile picture are stored using Google Firebase (including Firestore/Realtime Database, Firebase Storage, and related Firebase infrastructure). Data is transmitted using industry-standard encryption (HTTPS/TLS).
               </p>
             </div>
 
@@ -122,7 +130,7 @@ export default function PrivacyPolicy() {
               <ul className="flex flex-col gap-2.5 ml-1">
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
-                  <span><strong className="text-brand-text">Google Firebase</strong> — stores account and chat data and provides core app infrastructure.</span>
+                  <span><strong className="text-brand-text">Google Firebase</strong> — stores account data, chat data, and profile pictures, and provides core app infrastructure.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
@@ -141,7 +149,7 @@ export default function PrivacyPolicy() {
             <div className="flex flex-col gap-4">
               <h2 className="font-serif text-xl text-brand-text tracking-tight">5. Avatars</h2>
               <p>
-                The avatars currently available in Mikk are pre-made and provided by us — they are not generated from your personal photos, video, or likeness, and we do not use facial recognition or biometric identification to create them.
+                The avatars currently available in Mikk are pre-made and provided by us — they are not generated from your personal photos, video, or likeness, and we do not use facial recognition or biometric identification to create them. This is separate from your profile picture, which is a photo you select from your gallery to represent your account, not to generate your avatar.
               </p>
             </div>
 
@@ -149,7 +157,7 @@ export default function PrivacyPolicy() {
             <div className="flex flex-col gap-4">
               <h2 className="font-serif text-xl text-brand-text tracking-tight">6. Data Retention and Deletion</h2>
               <p>
-                We retain your account information and chat messages for as long as your account remains active, or as needed to provide the App's functionality. If you delete your account, we delete your associated personal data — name, gender, chat messages, and Mikk ID — from our active systems, except where we are required to retain limited information to comply with law, resolve disputes, prevent fraud, or enforce our agreements.
+                We retain your account information and chat messages for as long as your account remains active, or as needed to provide the App's functionality. If you delete your account, we delete your associated personal data — name, gender, chat messages, profile picture, and Mikk ID — from our active systems, except where we are required to retain limited information to comply with law, resolve disputes, prevent fraud, or enforce our agreements.
               </p>
               <p className="text-brand-text/80 font-medium text-xs font-mono uppercase tracking-wider">To delete your account:</p>
               <ul className="flex flex-col gap-2.5 ml-1">
