@@ -1,3 +1,4 @@
+
 import React from "react";
 import { useInView } from "../hooks/useInView";
 import PageMeta from "../components/PageMeta";
@@ -32,7 +33,7 @@ export default function TermsOfService() {
             <FileText className="h-3.5 w-3.5 text-brand-coral/60" />
             <span>Effective Date: August 22, 2026</span>
             <span className="text-brand-text/10">|</span>
-            <span>Last Updated: August 22, 2026</span>
+            <span>Last Updated: December 11, 2026</span>
           </div>
         </div>
 
@@ -87,11 +88,28 @@ export default function TermsOfService() {
               <p>
                 Mikk lets you exchange typed text messages with another user. Your messages are delivered through an animated 3D avatar using AI-generated voice (text-to-speech), lip-sync, and facial animation. Avatars currently available in the App are pre-made avatars provided by Mikk — you do not upload your own photo, video, or likeness to generate an avatar.
               </p>
+              <p>
+                Mikk also offers mikk.ai, an AI-powered avatar that you can chat with. See Section 5.
+              </p>
             </div>
 
             {/* Section 5 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">5. Acceptable Use</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">5. mikk.ai (AI Feature)</h2>
+              <p>
+                mikk.ai is an artificial intelligence, not a human being. Its replies are generated automatically and may be inaccurate, incomplete, or inappropriate. mikk.ai does not provide medical, legal, financial, or mental-health advice, and it is not a substitute for professional help or for real human support. If you are in crisis or need urgent help, please contact a qualified professional or local emergency services.
+              </p>
+              <p>
+                Your messages to mikk.ai are processed by us and by third-party AI service providers in order to generate replies and voice. Please do not share passwords, financial details, or other sensitive information in your conversations. You may rate mikk.ai's replies, report replies that are offensive or inappropriate, and share feedback, and we may use that feedback to improve mikk.ai and the App.
+              </p>
+              <p>
+                We may change, limit, or discontinue mikk.ai at any time.
+              </p>
+            </div>
+
+            {/* Section 6 */}
+            <div className="flex flex-col gap-4">
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">6. Acceptable Use</h2>
               <p>You agree not to use Mikk to:</p>
               <ul className="flex flex-col gap-2.5 ml-1">
                 <li className="flex items-start gap-2">
@@ -112,6 +130,10 @@ export default function TermsOfService() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                  <span>Attempt to misuse mikk.ai, including trying to generate harmful, unlawful, or sexually exploitative content, or to bypass its safeguards.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
                   <span>Attempt to reverse-engineer, scrape, or interfere with the App or its infrastructure.</span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -124,73 +146,76 @@ export default function TermsOfService() {
               </p>
             </div>
 
-            {/* Section 6 */}
-            <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">6. Content and Reporting</h2>
-              <p>
-                You are solely responsible for the messages you send. Mikk provides an in-app reporting feature so you can flag abusive, offensive, or otherwise inappropriate messages or user behavior. We review reports to inform our moderation and enforcement decisions.
-              </p>
-            </div>
-
             {/* Section 7 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">7. Intellectual Property</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">7. Content and Reporting</h2>
               <p>
-                Mikk, including its software, avatars, branding, and design, is owned by MIKK LABS PRIVATE LIMITED and protected by applicable intellectual property laws. You are granted a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes in accordance with these Terms. You retain ownership of the text messages you write, but you grant us a limited license to process, store, and transmit that text — including sending it to third-party providers such as our text-to-speech provider — solely to operate the App's features.
+                You are solely responsible for the messages you send. Mikk provides an in-app reporting feature so you can flag abusive, offensive, or otherwise inappropriate messages or user behavior. You can also report offensive or inappropriate mikk.ai replies in the App using the thumbs-down button on the reply. We review reports to inform our moderation and enforcement decisions.
               </p>
             </div>
 
             {/* Section 8 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">8. Account Deletion and Termination</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">8. Intellectual Property</h2>
               <p>
-                You may delete your account at any time via Account → Settings → Privacy & Safety → Delete Account within the App, by visiting <a href="https://mikk.live/delete-account" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/delete-account</a>, or by emailing <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a>. We may suspend or terminate your account if you violate these Terms, or as required by law.
+                Mikk, including its software, avatars, branding, and design, is owned by MIKK LABS PRIVATE LIMITED and protected by applicable intellectual property laws. You are granted a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes in accordance with these Terms. You retain ownership of the text messages you write, but you grant us a limited license to process, store, and transmit that text — including sending it to third-party providers such as our text-to-speech and AI service providers — solely to operate the App's features.
               </p>
             </div>
 
             {/* Section 9 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">9. Disclaimers</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">9. Account Deletion and Termination</h2>
               <p>
-                Mikk is provided "as is" and "as available," without warranties of any kind, express or implied. We do not guarantee that the App will be uninterrupted, error-free, or completely secure. AI-generated voice, lip-sync, and animation may not always perfectly reflect your intended tone or message.
+                You may delete your account at any time via Account → Settings → Privacy & Safety → Delete Account within the App, by visiting <a href="https://mikk.live/delete-account" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">mikk.live/delete-account</a>, or by emailing <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a>. We may suspend or terminate your account if you violate these Terms, or as required by law.
               </p>
             </div>
 
             {/* Section 10 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">10. Limitation of Liability</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">10. Disclaimers</h2>
               <p>
-                To the maximum extent permitted by law, MIKK LABS PRIVATE LIMITED shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App, including damages resulting from the conduct of other users.
+                Mikk is provided "as is" and "as available," without warranties of any kind, express or implied. We do not guarantee that the App will be uninterrupted, error-free, or completely secure. AI-generated voice, lip-sync, and animation may not always perfectly reflect your intended tone or message.
+              </p>
+              <p>
+                mikk.ai's responses are AI-generated and provided without any guarantee of accuracy, suitability, or reliability. You use them at your own risk.
               </p>
             </div>
 
             {/* Section 11 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">11. Indemnification</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">11. Limitation of Liability</h2>
               <p>
-                You agree to indemnify and hold harmless MIKK LABS PRIVATE LIMITED and its officers, employees, and affiliates from any claims, damages, or expenses arising from your violation of these Terms or misuse of the App.
+                To the maximum extent permitted by law, MIKK LABS PRIVATE LIMITED shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App, including damages resulting from the conduct of other users and damages resulting from your reliance on mikk.ai's responses.
               </p>
             </div>
 
             {/* Section 12 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">12. Governing Law</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">12. Indemnification</h2>
               <p>
-                These Terms are governed by the laws of India. Any disputes arising from these Terms or your use of Mikk shall be subject to the exclusive jurisdiction of the courts located in India.
+                You agree to indemnify and hold harmless MIKK LABS PRIVATE LIMITED and its officers, employees, and affiliates from any claims, damages, or expenses arising from your violation of these Terms or misuse of the App.
               </p>
             </div>
 
             {/* Section 13 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">13. Changes to These Terms</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">13. Governing Law</h2>
+              <p>
+                These Terms are governed by the laws of India. Any disputes arising from these Terms or your use of Mikk shall be subject to the exclusive jurisdiction of the courts located in India.
+              </p>
+            </div>
+
+            {/* Section 14 */}
+            <div className="flex flex-col gap-4">
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">14. Changes to These Terms</h2>
               <p>
                 We may revise these Terms from time to time. Continued use of Mikk after changes take effect constitutes your acceptance of the updated Terms.
               </p>
             </div>
 
-            {/* Section 14 */}
+            {/* Section 15 */}
             <div className="flex flex-col gap-4 border-t border-brand-text/5 pt-8">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">14. Contact Us</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">15. Contact Us</h2>
               <div className="flex flex-col gap-1">
                 <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
                 <span>Developer: Siddhant Singh</span>
