@@ -32,7 +32,7 @@ export default function PrivacyPolicy() {
             <Shield className="h-3.5 w-3.5 text-brand-coral/60" />
             <span>Effective Date: August 22, 2026</span>
             <span className="text-brand-text/10">|</span>
-            <span>Last Updated: August 22, 2026</span>
+            <span>Last Updated: December 11, 2026</span>
           </div>
         </div>
 
@@ -42,6 +42,9 @@ export default function PrivacyPolicy() {
 
             <p>
               Mikk ("we," "us," "our") is developed and operated by MIKK LABS PRIVATE LIMITED. This Privacy Policy explains how we collect, use, store, and protect information when you use the Mikk mobile application (the "App"). Mikk lets you exchange text messages that are delivered by an animated 3D avatar with AI-generated voice, lip-sync, and facial animation.
+            </p>
+            <p>
+              Mikk also offers mikk.ai, an AI-powered avatar you can chat with. mikk.ai is an artificial intelligence, not a human.
             </p>
             <p>
               By creating an account or using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
@@ -71,6 +74,14 @@ export default function PrivacyPolicy() {
                   <li className="flex items-start gap-2">
                     <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
                     <span><strong className="text-brand-text">Chat messages</strong> — the text messages you send and receive within the App.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                    <span><strong className="text-brand-text">mikk.ai conversations</strong> — the messages you send to mikk.ai and the replies it generates.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                    <span><strong className="text-brand-text">Feedback and reports</strong> — your thumbs up/down ratings on mikk.ai replies, the reason you select if you report a reply, and any answers you give about your experience with the App.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
@@ -109,7 +120,15 @@ export default function PrivacyPolicy() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
-                  <span><strong className="text-brand-text">Text-to-speech processing</strong> — the text of your messages is sent to a third-party AI provider (currently xAI's Grok) solely to generate the synthesized voice audio your avatar speaks with.</span>
+                  <span><strong className="text-brand-text">Text-to-speech processing</strong> — the text of your messages is sent to third-party AI providers (currently xAI's Grok and OpenAI) to prepare the text and generate the synthesized voice audio your avatar speaks with.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                  <span><strong className="text-brand-text">mikk.ai messages</strong> — sent to our servers and to a third-party AI provider (currently OpenAI) to generate mikk.ai's replies.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                  <span><strong className="text-brand-text">Feedback and reports</strong> — used to review reported replies, keep mikk.ai safe, and improve mikk.ai and the App.</span>
                 </li>
               </ul>
               <p>We do not sell your personal data to any third party.</p>
@@ -119,7 +138,10 @@ export default function PrivacyPolicy() {
             <div className="flex flex-col gap-4">
               <h2 className="font-serif text-xl text-brand-text tracking-tight">3. Where Your Data Is Stored</h2>
               <p>
-                Your account information, chat messages, and profile picture are stored using Google Firebase (including Firestore/Realtime Database, Firebase Storage, and related Firebase infrastructure). Data is transmitted using industry-standard encryption (HTTPS/TLS).
+                Your account information, chat messages, profile picture, and feedback or report data are stored using Google Firebase (including Firestore/Realtime Database, Firebase Storage, and related Firebase infrastructure). Data is transmitted using industry-standard encryption (HTTPS/TLS).
+              </p>
+              <p>
+                Real-time avatar data (voice audio and animation data) is relayed through servers hosted on Amazon Web Services (AWS). Our backend functions that generate mikk.ai replies run on Google Cloud Functions for Firebase.
               </p>
             </div>
 
@@ -130,15 +152,23 @@ export default function PrivacyPolicy() {
               <ul className="flex flex-col gap-2.5 ml-1">
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
-                  <span><strong className="text-brand-text">Google Firebase</strong> — stores account data, chat data, and profile pictures, and provides core app infrastructure.</span>
+                  <span><strong className="text-brand-text">Google Firebase and Google Cloud Functions</strong> — store account data, chat data, profile pictures, and feedback data, run the backend that handles mikk.ai requests, and provide core app infrastructure.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
-                  <span><strong className="text-brand-text">xAI (Grok)</strong> — receives the text of your messages for the sole purpose of generating synthesized speech audio. We do not send your name, gender, or account identifiers to this provider beyond what is technically necessary to generate the requested audio.</span>
+                  <span><strong className="text-brand-text">xAI (Grok)</strong> — receives the text of your messages to generate synthesized speech audio. We do not send your name, gender, or account identifiers to this provider beyond what is technically necessary to generate the requested audio.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                  <span><strong className="text-brand-text">OpenAI</strong> — receives message text to prepare it for speech and to generate mikk.ai's replies. We do not send your name, gender, or account identifiers to this provider beyond what is technically necessary to provide the requested service.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-brand-coral/60 mt-1 shrink-0">·</span>
+                  <span><strong className="text-brand-text">Amazon Web Services (AWS)</strong> — hosts the servers that relay real-time avatar data (voice audio and animation) between users.</span>
                 </li>
               </ul>
               <p>
-                These providers are limited, contractually and technically, to using this data to provide the requested service. We encourage you to review the privacy practices of these providers for further detail on how they handle data submitted to their systems.
+                We use these providers under their service terms to provide the requested service. We encourage you to review the privacy practices of these providers for further detail on how they handle data submitted to their systems.
               </p>
               <p>
                 As Mikk grows, we may add or change service providers (for example, additional AI providers for voice or avatar rendering). We will update this policy to reflect any such changes.
@@ -155,9 +185,27 @@ export default function PrivacyPolicy() {
 
             {/* Section 6 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">6. Data Retention and Deletion</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">6. mikk.ai and AI-Generated Content</h2>
               <p>
-                We retain your account information and chat messages for as long as your account remains active, or as needed to provide the App's functionality. If you delete your account, we delete your associated personal data — name, gender, chat messages, profile picture, and Mikk ID — from our active systems, except where we are required to retain limited information to comply with law, resolve disputes, prevent fraud, or enforce our agreements.
+                mikk.ai is AI-generated and may be inaccurate or inappropriate. It is not a person and does not provide medical, legal, or mental-health advice. Please do not share sensitive information such as passwords or financial details in your conversations.
+              </p>
+              <p>
+                If a mikk.ai reply is offensive, harmful, or otherwise inappropriate, you can report it from within the App using the thumbs-down button on the reply. We review reports to improve mikk.ai's safeguards.
+              </p>
+            </div>
+
+            {/* Section 7 */}
+            <div className="flex flex-col gap-4">
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">7. Data Retention and Deletion</h2>
+              <p>
+                We retain your account information and chat messages for as long as your account remains active, or as needed to provide the App's functionality.
+              </p>
+              {/* TODO: confirm how long mikk.ai conversations are kept (and whether Cloud Function logs store them), then make this sentence specific. */}
+              <p>
+                mikk.ai conversations are retained only as needed to provide the feature. Feedback and report data (ratings, selected reasons, and the related reply) are kept for as long as needed to review reports and improve mikk.ai.
+              </p>
+              <p>
+                If you delete your account, we delete your associated personal data — name, gender, chat messages, mikk.ai conversations and feedback, profile picture, and Mikk ID — from our active systems, except where we are required to retain limited information to comply with law, resolve disputes, prevent fraud, or enforce our agreements.
               </p>
               <p className="text-brand-text/80 font-medium text-xs font-mono uppercase tracking-wider">To delete your account:</p>
               <ul className="flex flex-col gap-2.5 ml-1">
@@ -172,41 +220,41 @@ export default function PrivacyPolicy() {
               </ul>
             </div>
 
-            {/* Section 7 */}
+            {/* Section 8 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">7. Your Rights</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">8. Your Rights</h2>
               <p>
                 Depending on your location, you may have rights to access, correct, or request deletion of your personal data, and to object to certain processing. To exercise these rights, contact us at <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a>. We currently operate primarily in India and aim to comply with applicable data protection law, including India's Digital Personal Data Protection Act, 2023. As we expand to additional regions, we will update this policy to reflect applicable regional rights (for example, GDPR or CCPA).
               </p>
             </div>
 
-            {/* Section 8 */}
+            {/* Section 9 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">8. Children's Privacy</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">9. Children's Privacy</h2>
               <p>
                 Mikk is restricted to users 18 years of age and older. We do not knowingly collect personal data from anyone under 18. If we learn that we have inadvertently collected data from a user under 18, we will delete it promptly. If you believe a minor is using Mikk, please contact us at <a href="mailto:contact@mikk.live" className="text-brand-coral/80 hover:text-brand-coral underline underline-offset-2 transition-colors">contact@mikk.live</a>.
               </p>
             </div>
 
-            {/* Section 9 */}
+            {/* Section 10 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">9. Security</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">10. Security</h2>
               <p>
                 We use reasonable technical and organizational measures, including encrypted data transmission, to protect your information. No method of transmission or storage is 100% secure, and we cannot guarantee absolute security.
               </p>
             </div>
 
-            {/* Section 10 */}
+            {/* Section 11 */}
             <div className="flex flex-col gap-4">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">10. Changes to This Policy</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">11. Changes to This Policy</h2>
               <p>
                 We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last Updated" date above and, where appropriate, through an in-app notice.
               </p>
             </div>
 
-            {/* Section 11 */}
+            {/* Section 12 */}
             <div className="flex flex-col gap-4 border-t border-brand-text/5 pt-8">
-              <h2 className="font-serif text-xl text-brand-text tracking-tight">11. Contact Us</h2>
+              <h2 className="font-serif text-xl text-brand-text tracking-tight">12. Contact Us</h2>
               <div className="flex flex-col gap-1">
                 <span className="text-brand-text">MIKK LABS PRIVATE LIMITED</span>
                 <span>Developer: Siddhant Singh</span>
